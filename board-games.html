@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mark’s board games</title>
-<meta name="claude:search" content="A page about five original board and card games to play in the browser, each in its own illustrated band with what kind of game it is, how long it runs, how to win and a Play button. Games shelf, portfolio.">
+<meta name="claude:search" content="A page about five original board and card games to play in the browser, each in its own illustrated band with its complexity out of five, similar well-known games, how to win and a Play button. Games shelf, portfolio.">
 <meta name="description" content="Five original board and card games to play in your browser, alone or with friends.">
 <meta name="theme-color" content="#f6e9cd">
 <link rel="icon" href="img/icon.png">
@@ -19,12 +19,15 @@
   <a class="back" href="index.html">Mark’s projects</a>
   <h1>Board games</h1>
   <p>Five games I’ve designed. Each one is free to play in your browser: take on the computer, or send friends a link and play together.</p>
-  <nav aria-label="Games">
-    <a href="#sprinkles">Sprinkles</a>
-    <a href="#not-to-yield">Not to Yield</a>
-    <a href="#weave-got-this">Weave Got This</a>
-    <a href="#tulip-mania">Tulip Mania</a>
-    <a href="#ashurbanipal">Ashurbanipal’s world</a>
+  <nav aria-label="Games, lightest first">
+    <p>Complexity, lightest first</p>
+    <ul>
+      <li><a href="#sprinkles"><strong>Sprinkles</strong></a><span><span class="pips" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span><span class="sr">Complexity 2 out of 5: </span>Light</span></li>
+      <li><a href="#weave-got-this"><strong>Weave Got This</strong></a><span><span class="pips" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span><span class="sr">Complexity 2 out of 5: </span>Light</span></li>
+      <li><a href="#tulip-mania"><strong>Tulip Mania</strong></a><span><span class="pips" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span><span class="sr">Complexity 2 out of 5: </span>Light</span></li>
+      <li><a href="#not-to-yield"><strong>Not to Yield</strong></a><span><span class="pips" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span><span class="sr">Complexity 3 out of 5: </span>Medium</span></li>
+      <li><a href="#ashurbanipal"><strong>Ashurbanipal’s world</strong></a><span><span class="pips" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span><span class="sr">Complexity 4 out of 5: </span>Medium to heavy</span></li>
+    </ul>
   </nav>
 </div>
 
@@ -34,7 +37,9 @@
       <h2>Sprinkles</h2>
       <p>A cosy, silly game about running a doughnut shop. Fill orders, push your luck and close up before the third disaster.</p>
       <p class="who">Solo or with friends</p>
+      <p class="like">You’ll like this if you like <strong>The Quacks of Quedlinburg or Port Royal</strong>. You build your own bag of ingredients, and each draw might be the one that ends your day.</p>
       <dl>
+        <div><dt>Complexity</dt><dd><span class="pips" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span><span class="sr">2 out of 5. </span><b>Light.</b> Draw, serve, buy: a turn is simple, and the choice is when to stop</dd></div>
         <div><dt>Kind</dt><dd>Push your luck, and fill your own bag of ingredients</dd></div>
         <div><dt>Length</dt><dd>Six, eight or ten days of trading</dd></div>
         <div><dt>To win</dt><dd>Have the most points when the last day ends</dd></div>
@@ -48,27 +53,14 @@
     </div>
   </section>
 
-  <section id="not-to-yield">
-    <div class="words">
-      <h2>Not to Yield</h2>
-      <p>A board game about the race for the poles, with cards drawn from the real history of polar exploration. Yes, somebody did play the bagpipes to a penguin.</p>
-      <p class="who">One to four players</p>
-      <dl>
-        <div><dt>Kind</dt><dd>Lead expeditions: raise money, sail, cross the ice and get home</dd></div>
-        <div><dt>Where</dt><dd>The Northwest Passage, the North Pole and the South Pole</dd></div>
-        <div><dt>To win</dt><dd>Come home with the most fame</dd></div>
-      </dl>
-      <a class="play" href="https://marktinsley-gif.github.io/not-to-yield/">Play Not to Yield</a>
-    </div>
-    <div class="art full"><img src="img/piper.webp" alt="A piper in a kilt plays to an emperor penguin on the ice" loading="lazy"></div>
-  </section>
-
   <section id="weave-got-this">
     <div class="words">
       <h2>Weave Got This</h2>
       <p>A dog agility card race. Choose a breed, build your deck and race a season of courses.</p>
       <p class="who">One to six players</p>
+      <p class="like">You’ll like this if you like <strong>Flamme Rouge, Heat: Pedal to the Metal or The Quest for El Dorado</strong>. It’s a race run on your deck, and pushing too hard clogs it with cards you can’t play.</p>
       <dl>
+        <div><dt>Complexity</dt><dd><span class="pips" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span><span class="sr">2 out of 5. </span><b>Light.</b> Play left and right cards to run; the skill is in not overdoing it</dd></div>
         <div><dt>Kind</dt><dd>Racing and deck building, with everyone running at once</dd></div>
         <div><dt>Length</dt><dd>Usually four courses, each longer than the last</dd></div>
         <div><dt>To win</dt><dd>Score the most points for your finishing places</dd></div>
@@ -89,7 +81,9 @@
       <h2>Tulip Mania</h2>
       <p>A trick-taking, deck-building card game set in the Dutch tulip craze of 1637. Every trick is a day at the market, and last place’s card rots.</p>
       <p class="who">Four seats, filled by friends or the computer</p>
+      <p class="like">You’ll like this if you like <strong>The Fox in the Forest, Dominion or a good game of whist</strong>. Tricks feel familiar, but every place in the trick does something, and your deck changes as you play.</p>
       <dl>
+        <div><dt>Complexity</dt><dd><span class="pips" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span><span class="sr">2 out of 5. </span><b>Light.</b> A short rulebook, but coming first isn’t always what you want</dd></div>
         <div><dt>Kind</dt><dd>Trick taking and deck building, with a standard pack of cards</dd></div>
         <div><dt>Each day</dt><dd>Your place in the trick decides your reward</dd></div>
         <div><dt>To win</dt><dd>Have the biggest fortune when the bubble bursts</dd></div>
@@ -99,12 +93,31 @@
     <div class="art full"><img src="img/painting.webp" alt="Oil-style painting of striped tulips under a stormy sky" loading="lazy"></div>
   </section>
 
+  <section id="not-to-yield">
+    <div class="words">
+      <h2>Not to Yield</h2>
+      <p>A board game about the race for the poles, with cards drawn from the real history of polar exploration. Yes, somebody did play the bagpipes to a penguin.</p>
+      <p class="who">One to four players</p>
+      <p class="like">You’ll like this if you like <strong>Lost Ruins of Arnak or Raiders of the North Sea</strong>. You place crew to prepare at home, then set off with cards that each have two uses.</p>
+      <dl>
+        <div><dt>Complexity</dt><dd><span class="pips" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span><span class="sr">3 out of 5. </span><b>Medium.</b> Several ways to earn fame, and an expedition to plan around each</dd></div>
+        <div><dt>Kind</dt><dd>Lead expeditions: raise money, sail, cross the ice and get home</dd></div>
+        <div><dt>Where</dt><dd>The Northwest Passage, the North Pole and the South Pole</dd></div>
+        <div><dt>To win</dt><dd>Come home with the most fame</dd></div>
+      </dl>
+      <a class="play" href="https://marktinsley-gif.github.io/not-to-yield/">Play Not to Yield</a>
+    </div>
+    <div class="art full"><img src="img/piper.webp" alt="A piper in a kilt plays to an emperor penguin on the ice" loading="lazy"></div>
+  </section>
+
   <section id="ashurbanipal">
     <div class="words">
       <h2>Ashurbanipal’s world</h2>
       <p>A dice-driven board game of trade and rival kings in the Near East of 650 BC.</p>
       <p class="who">Up to four players</p>
+      <p class="like">You’ll like this if you like <strong>Brass: Birmingham or The Castles of Burgundy</strong>. You climb through levels of buildings, share a network with your rivals, and make the most of the dice you rolled.</p>
       <dl>
+        <div><dt>Complexity</dt><dd><span class="pips" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span><span class="sr">4 out of 5. </span><b>Medium to heavy.</b> Few actions, but a lot to weigh up in each one</dd></div>
         <div><dt>Kind</dt><dd>Dice, building and trade routes across six regions</dd></div>
         <div><dt>Length</dt><dd>Six eras, and 18 turns per player in all</dd></div>
         <div><dt>To win</dt><dd>Have the most points after the sixth era</dd></div>
