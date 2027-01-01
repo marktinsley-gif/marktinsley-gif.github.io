@@ -1,0 +1,89 @@
+:root{color-scheme:light;--gut:max(6vw,20px)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:#16282c;color:#16282c;font:18px/1.5 'Alegreya Sans',system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+h1,h2,p,figure{margin:0}
+h1,h2{line-height:1.05;text-wrap:balance}
+a:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+
+/* First screen: characters from every game on the ice */
+header{position:relative;background:linear-gradient(#7d9ca0,#a5bcb9 45%,#bdd0ca 75%,#bdd0ca);overflow:hidden}
+.intro{position:relative;z-index:2;padding:40px var(--gut) 0}
+h1{font:800 clamp(38px,5vw,60px)/1.02 Alegreya,Georgia,serif}
+.intro p{margin-top:14px;max-width:34ch;font-size:19px}
+nav{display:flex;flex-wrap:wrap;gap:0 20px;margin-top:12px}
+nav a{color:inherit;font-weight:700;display:inline-flex;align-items:center;min-height:44px;text-underline-offset:4px}
+.scene{position:relative;margin-top:-30px}
+.scene img{position:absolute}
+.scene .ship{position:static;width:100%;height:auto;-webkit-mask:linear-gradient(transparent,#000 22%);mask:linear-gradient(transparent,#000 22%)}
+.scene .king{width:17%;right:5%;top:17%}
+.scene .t1{width:12%;right:31%;bottom:5%}
+.scene .t2{width:13%;right:20%;bottom:1%}
+.scene .yeti{width:21%;right:1%;bottom:4%;border:5px solid #fbf4e4;border-radius:10px;rotate:5deg;box-shadow:0 5px 0 #16282c55}
+.scene .d1{width:26%;left:1%;bottom:2%}
+.scene .d2{width:23%;left:25%;bottom:0}
+
+/* One band per game, each in the game's own colours and lettering */
+section{position:relative;display:grid;overflow:hidden}
+.words{padding:48px var(--gut) 32px;align-self:center}
+h2{font-size:clamp(38px,5vw,60px);font-weight:400}
+.words p{margin-top:14px;max-width:40ch;font-size:20px}
+.words .who{font-size:17px;font-weight:700}
+.play{display:inline-flex;align-items:center;min-height:52px;margin-top:22px;padding:8px 24px;border-radius:8px;font-weight:800;font-size:19px;text-decoration:none;background:var(--btn);color:var(--on)}
+.play:hover{filter:brightness(1.08)}
+.full img{width:100%;height:100%;object-fit:cover}
+
+#sprinkles{background:#2b3060;color:#fdf3e0;--btn:#f4b942;--on:#2b2140}
+#sprinkles h2{font-family:'IM Fell DW Pica',Georgia,serif}
+.cards{display:flex;justify-content:center;align-items:center;padding:44px 14px;background:url(img/street.webp) center/cover}
+.cards figure{width:36%;max-width:230px;margin:0 -1.5%;background:#fdf3e0;color:#2b2140;border:3px solid #2b2140;border-radius:12px;overflow:hidden;rotate:-5deg}
+.cards figure:nth-child(2){rotate:1deg;translate:0 -14px;z-index:1}
+.cards figure:nth-child(3){rotate:6deg}
+.cards figcaption{font:clamp(15px,1.6vw,20px)/1.2 'IM Fell DW Pica',serif;text-align:center;padding:8px 2px}
+
+#not-to-yield{background:#0f4a55;color:#fff;--btn:#f0a63c;--on:#0b2f37}
+#not-to-yield h2{font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-weight:700;font-size:clamp(46px,6vw,76px)}
+
+#weave-got-this{background:linear-gradient(#fff 0 calc(100% - 70px),#b9d98c 0);color:#2a2628;--btn:#2f66b5;--on:#fff}
+#weave-got-this h2{font-family:Fraunces,Georgia,serif;font-weight:700}
+.pack{display:flex;align-items:flex-end;justify-content:center;padding:0 10px 18px}
+.pack img{width:27%;margin:0 -3.5%}
+.pack img:nth-child(even){z-index:1;margin-bottom:-8px;width:23%}
+
+#tulip-mania{background:#1d4a3a;color:#fff;--btn:#f2c744;--on:#1b2c20}
+#tulip-mania h2{font-family:'IM Fell English SC',Georgia,serif}
+#tulip-mania .full{aspect-ratio:1/1}
+#tulip-mania .full img{object-position:50% 30%}
+
+#ashurbanipal{background:linear-gradient(#0d4450,#197579 62%,#3b8a78);color:#fdf3dc;--btn:#eab93a;--on:#0d3640}
+#ashurbanipal h2{font-family:Marcellus,Georgia,serif}
+.city{width:max(100%,760px);max-width:none;justify-self:center}
+
+#more{display:block;background:#f6e9cd;color:#2b2118;padding:52px var(--gut) 60px}
+#more h2{font:800 clamp(34px,4vw,48px)/1.05 Alegreya,Georgia,serif}
+.items{display:grid;gap:8px 48px;margin-top:20px}
+.item{display:grid;grid-template-columns:92px 1fr;gap:20px;align-items:center;padding:14px 0;color:inherit;text-decoration:none}
+.item strong{display:block;font-size:23px;line-height:1.2;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+.sign{width:92px;height:92px;display:grid;place-items:center;border-radius:10px;background:#1d4266;color:#f6e9cd;font:52px/1 'Noto Sans Egyptian Hieroglyphs',serif}
+.sign.grid{grid-template:repeat(3,20px)/repeat(3,20px);place-content:center;place-items:stretch;gap:4px;background:#c8451a}
+.grid i{background:#f6e9cd}.grid i:nth-child(3n+2):not(:nth-child(5)),.grid i:nth-child(7){background:#2b2118}
+
+footer{color:#dfe9e6;padding:28px var(--gut)}
+footer a{color:inherit}
+
+@media(min-width:800px){
+  header{min-height:min(76vw,720px)}
+  .intro{width:46%;padding-top:clamp(40px,7vw,90px)}
+  .scene{position:absolute;right:0;bottom:0;width:min(70%,940px);margin:0}
+  .scene .ship{-webkit-mask:linear-gradient(90deg,transparent,#000 24%),linear-gradient(transparent,#000 22%);-webkit-mask-composite:source-in;mask:linear-gradient(90deg,transparent,#000 24%),linear-gradient(transparent,#000 22%);mask-composite:intersect}
+  .scene .d1{width:21%;left:4%}.scene .d2{width:19%;left:24%}
+  .scene .yeti{right:2%}.scene .t2{right:21%}.scene .t1{right:33%}
+  section:not(#more,#ashurbanipal){grid-template-columns:1fr 1fr;min-height:480px}
+  #not-to-yield .words,#tulip-mania .words{order:2}
+  #tulip-mania .full{aspect-ratio:auto;max-height:640px}
+  #ashurbanipal .words{justify-self:center;text-align:center;padding-top:72px}
+  #ashurbanipal .words p{margin-inline:auto}
+  .items{grid-template-columns:1fr 1fr}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
