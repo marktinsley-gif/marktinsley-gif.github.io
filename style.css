@@ -121,7 +121,7 @@ footer a{color:inherit}
   .scene .d1{width:21%;left:4%}.scene .d2{width:19%;left:24%}
   .scene .yeti{right:2%}.scene .t2{right:21%}.scene .t1{right:33%}
   section:not(#more,#games,#ashurbanipal){grid-template-columns:1fr 1fr;min-height:480px}
-  #not-to-yield .words,#tulip-mania .words{order:2}
+  #not-to-yield .words,#sprinkles .words{order:2}
   #tulip-mania .full{aspect-ratio:auto;position:relative}#tulip-mania .full img{position:absolute;inset:0}
   .top{display:grid;grid-template-columns:1fr 1fr;column-gap:6vw}.top .back{justify-self:start;grid-column:span 2}.top h1{align-self:end}.top p{max-width:40ch}.top nav{grid-area:2/2/span 2;margin:0;max-width:none}
   #ashurbanipal .words{justify-self:center;text-align:center;padding-top:72px}
