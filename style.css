@@ -24,12 +24,44 @@ nav a{color:inherit;font-weight:700;display:inline-flex;align-items:center;min-h
 .scene .d1{width:26%;left:1%;bottom:2%}
 .scene .d2{width:23%;left:25%;bottom:0}
 
+/* Home page: a poster for each game */
+#games{display:block;background:#2b2118;color:#f6e9cd;padding:48px var(--gut) 56px;--btn:#eab93a;--on:#2b2118}
+#games h2{font:800 clamp(34px,4vw,48px)/1.05 Alegreya,Georgia,serif}
+#games h2 a{color:inherit;text-decoration-thickness:3px;text-underline-offset:6px}
+#games p{margin-top:10px;font-size:20px}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:24px}
+.tiles a{display:flex;flex-direction:column;border-radius:10px;overflow:hidden;text-decoration:none;background:var(--c);color:var(--t)}
+.tiles a:first-child{grid-column:span 2}
+.tiles img{width:100%;height:200px;object-fit:cover;transition:scale .25s}
+.tiles a:hover img{scale:1.04}
+.tiles strong{position:relative;background:var(--c);padding:12px 14px 14px;font-size:23px;line-height:1.1;font-weight:400;margin-top:auto}
+.tiles .sprinkles{--c:#2b3060;--t:#fdf3e0}.tiles .sprinkles strong{font-family:'IM Fell DW Pica',serif}
+.tiles .sprinkles img{object-position:50% 40%}
+.tiles .not-to-yield{--c:#0f4a55;--t:#fff}.tiles .not-to-yield strong{font-family:'Barlow Condensed',sans-serif;font-weight:700}
+.tiles .not-to-yield img{object-position:45% 50%}
+.tiles .weave-got-this{--c:#fff;--t:#2a2628}.tiles .weave-got-this strong{font-family:Fraunces,serif;font-weight:700;font-size:21px}
+.tiles .weave-got-this img{object-fit:contain;padding-top:12px;background:linear-gradient(#fff 82%,#b9d98c 0)}
+.tiles .tulip-mania{--c:#1d4a3a;--t:#fff}.tiles .tulip-mania strong{font-family:'IM Fell English SC',serif}
+.tiles .tulip-mania img{object-position:50% 20%}
+.tiles .ashurbanipal{--c:#0d4450;--t:#fdf3dc}.tiles .ashurbanipal strong{font-family:Marcellus,serif;font-size:21px}
+.tiles .ashurbanipal img{object-fit:contain;padding:16px}
+
+/* Top of the board games page */
+.top{background:#f6e9cd;color:#2b2118;padding:20px var(--gut) 28px}
+.back{display:inline-flex;align-items:center;min-height:44px;color:inherit;font-weight:700;text-underline-offset:4px}
+.back::before{content:'';width:9px;height:9px;margin-right:8px;border:solid;border-width:0 0 3px 3px;rotate:45deg}
+.top h1{margin-top:12px}
+.top p{margin-top:12px;max-width:52ch;font-size:20px}
+
 /* One band per game, each in the game's own colours and lettering */
 section{position:relative;display:grid;overflow:hidden}
 .words{padding:48px var(--gut) 32px;align-self:center}
 h2{font-size:clamp(38px,5vw,60px);font-weight:400}
 .words p{margin-top:14px;max-width:40ch;font-size:20px}
 .words .who{font-size:17px;font-weight:700}
+dl{margin:20px 0 0;max-width:460px;font-size:17px;line-height:1.35}
+dl div{display:grid;grid-template-columns:5em 1fr;gap:12px;padding:9px 0;border-top:1px solid color-mix(in srgb,currentColor 30%,transparent)}
+dt{font-weight:800}dd{margin:0}
 .play{display:inline-flex;align-items:center;min-height:52px;margin-top:22px;padding:8px 24px;border-radius:8px;font-weight:800;font-size:19px;text-decoration:none;background:var(--btn);color:var(--on)}
 .play:hover{filter:brightness(1.08)}
 .full img{width:100%;height:100%;object-fit:cover}
@@ -79,11 +111,12 @@ footer a{color:inherit}
   .scene .ship{-webkit-mask:linear-gradient(90deg,transparent,#000 24%),linear-gradient(transparent,#000 22%);-webkit-mask-composite:source-in;mask:linear-gradient(90deg,transparent,#000 24%),linear-gradient(transparent,#000 22%);mask-composite:intersect}
   .scene .d1{width:21%;left:4%}.scene .d2{width:19%;left:24%}
   .scene .yeti{right:2%}.scene .t2{right:21%}.scene .t1{right:33%}
-  section:not(#more,#ashurbanipal){grid-template-columns:1fr 1fr;min-height:480px}
+  section:not(#more,#games,#ashurbanipal){grid-template-columns:1fr 1fr;min-height:480px}
   #not-to-yield .words,#tulip-mania .words{order:2}
   #tulip-mania .full{aspect-ratio:auto;max-height:640px}
   #ashurbanipal .words{justify-self:center;text-align:center;padding-top:72px}
-  #ashurbanipal .words p{margin-inline:auto}
+  #ashurbanipal .words p,#ashurbanipal dl{margin-inline:auto}#ashurbanipal dl{text-align:left}
+  .tiles{grid-template-columns:repeat(5,1fr);gap:16px}.tiles a:first-child{grid-column:auto}.tiles img{height:clamp(200px,24vw,320px)}
   .items{grid-template-columns:1fr 1fr}
 }
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.tiles img{transition:none}}
